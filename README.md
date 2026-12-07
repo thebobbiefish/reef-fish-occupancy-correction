@@ -1,6 +1,6 @@
 # Correcting reef-fish surveys for the fish we miss
 
-I am Bobbie J Suarez, a quantitative ecologist. This repository is a small, runnable example of a problem from my master's work at the University of Hawaii at Hilo. Divers counting reef fish miss species that are really there. The design I have in mind is the kind of survey run by NOAA's Coral Reef Ecosystem Program: many sites, and two replicate surveys at each site.
+This repository is a small, runnable example of a problem from my master's work at the University of Hawaii at Hilo. Divers counting reef fish miss species that are really there. The design I have in mind is the kind of survey run by NOAA's Coral Reef Ecosystem Program: many sites, and two replicate surveys at each site.
 
 Every survey in this repository is simulated. The site labels are made up. There are no coordinates and no estimates from a field study.
 
