@@ -1,0 +1,5 @@
+These files are simulated. Nothing in this folder is a real dive survey.
+
+site_001, site_002, and the rest are made-up labels. There are no real site
+names, site codes, or coordinates here. R/01_simulate_survey.R rebuilds every
+file from a fixed seed. See the README in the repository root.
