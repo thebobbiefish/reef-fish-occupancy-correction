@@ -1,0 +1,5 @@
+species,label,psi0,psi_slope,p0,p_slope,boundary_case,mean_psi,mean_p,naive_occupancy,n_sites,n_detected,n_hist_11,n_hist_single,n_hist_00,draw_tries
+easy,Easy to see,0.75,0.85,0.88,0.4,FALSE,0.730665447574294,0.874051970122062,0.713333333333333,300,214,161,53,86,1
+moderate,Moderately cryptic,0.62,1.05,0.42,0.7,FALSE,0.608028230591634,0.429863854912515,0.433333333333333,300,130,37,93,170,1
+cryptic,Quite cryptic,0.55,0.95,0.3,0.55,FALSE,0.550321036161246,0.313170473555522,0.28,300,84,12,72,216,1
+very_cryptic,Very cryptic,0.48,0,0.035,0,TRUE,0.48,0.035,0.0433333333333333,300,13,0,13,287,2
